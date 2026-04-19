@@ -1,6 +1,6 @@
 # claude-ssh-skill
 
-A [Claude Code](https://github.com/anthropics/claude-code) skill that enables Claude to execute commands and transfer files on remote servers over SSH.
+A [Claude Code](https://github.com/anthropics/claude-code) skill that enables Claude to execute commands and transfer files on remote servers over SSH. Give me a star 🌟 if you wish to support my work, thank you.
 
 ## Overview
 
