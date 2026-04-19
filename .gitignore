@@ -1,0 +1,4 @@
+servers/.env
+remote_data/*
+
+.DS_Store
